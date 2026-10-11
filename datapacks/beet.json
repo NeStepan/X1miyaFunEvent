@@ -1,0 +1,11 @@
+{
+    "name": "map",
+    "require": [
+        "bolt"
+    ],
+    "data_pack": {
+        "load": ["develop"]
+    },
+    "pipeline": ["mecha"],
+    "output": "."
+}
