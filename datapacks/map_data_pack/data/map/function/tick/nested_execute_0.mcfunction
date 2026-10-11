@@ -9,3 +9,4 @@ attribute @s minecraft:step_height base set 1
 attribute @s minecraft:safe_fall_distance base set 10
 attribute @s minecraft:fall_damage_multiplier base set 0.25
 attribute @s minecraft:block_interaction_range base set 0
+attribute @s minecraft:movement_speed base set 0.15

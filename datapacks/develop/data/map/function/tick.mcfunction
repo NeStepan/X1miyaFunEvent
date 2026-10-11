@@ -11,6 +11,7 @@ as @a[team=x]:
     attribute @s minecraft:safe_fall_distance base set 10
     attribute @s minecraft:fall_damage_multiplier base set 0.25
     attribute @s minecraft:block_interaction_range base set 0
+    attribute @s minecraft:movement_speed base set 0.15
 as @a[team=fem]:
     attribute @s minecraft:entity_interaction_range base reset
     attribute @s minecraft:attack_speed base reset
@@ -22,6 +23,8 @@ as @a[team=fem]:
     attribute @s minecraft:fall_damage_multiplier base set 0
     attribute @s minecraft:safe_fall_distance base reset
     attribute @s minecraft:block_interaction_range base set 0
+    attribute @s minecraft:movement_speed base set 0.12
+
 scoreboard players operation temp main = max main
 execute store result score temp2 main run stopwatch query minecraft:timer
 scoreboard players operation temp main -= temp2 main
